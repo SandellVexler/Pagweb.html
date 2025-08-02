@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¿Me perdonas?</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #CCA9DD;
+      padding: 40px;
+    }
+
+    img#sad snoopy {
+      width: 150px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #333;
+    }
+
+    p {
+      color: #666;
+      font-size: 18px;
+    }
+
+    button {
+      font-size: 24px;
+      padding: 15px 40px;
+      margin: 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    #siBtn {
+      background-color: #ea899a;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #ea899a;
+      color: white;
+    }
+
+    #mensajeFinal {
+      display: none;
+      margin-top: 40px;
+    }
+
+    .gif {
+      width: 120px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <img id="sad snoopy" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXA3NmdlYm0wdjhucHd4djNpcHU2cmdjcjlueWs1ZDl3cmd3NjJoMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8boMf1VXVHoJy/giphy.gif" alt="sad snoopy" />
+  <h1>Perdoname miamor</h1>
+  <p>hazlo por Snoopy y nuestro hijito Mochi 🥺</p>
+
+  <div id="botones">
+    <button id="siBtn">SIII TE AMO MUCHO</button>
+    <button id="noBtn">NO, SANDELL TE ODIO ALEJATE DE MI</button>
+  </div>
+
+  <div id="mensajeFinal">
+    <h2>SJAKSJAKSJAJSA GRACIAS POR PERDONARME MIAMOR TE AMO MUCHO</h2>
+    <p>Nunca voy a volver a repetir lo que hice, me siento muy mal por haberte hecho sentir así,soy un idiota por tratar de reprimir mis emociones así que ahora vas a ver mi lado cariñoso todo el tiempo hasta que te aburras :D.</p>
+    <img class="gif" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NWg2ejcybTN4eHNoYXNjOGc1dWJlaG41M2dnbjZsMnloZHh0Z3U0NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vz1cEfM0VFpII/giphy.gif" alt="beso" />
+    <img class="gif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDc3MHA5cWpvdzh2eHcxM3BndmpkNHF4ZHQ5YjJkNm1kcjlpd3RnYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7vDoUoDZHoUQxMPkd7/giphy.gif" alt="abrazo" />
+  </div>
+
+  <script>
+    const siBtn = document.getElementById("siBtn");
+    const noBtn = document.getElementById("noBtn");
+    const mensajeFinal = document.getElementById("mensajeFinal");
+    const botones = document.getElementById("botones");
+
+    let escala = 1;
+
+    siBtn.addEventListener("click", () => {
+      mensajeFinal.style.display = "block";
+      botones.style.display = "none";
+    });
+
+    noBtn.addEventListener("click", () => {
+      escala += 0.2;
+      siBtn.style.transform = `scale(${escala})`;
+      noBtn.innerText = "PERO MIAMOR 🥺";
+    });
+  </script>
+
+</body>
+</html>
